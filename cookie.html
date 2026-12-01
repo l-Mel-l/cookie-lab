@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Cookie student - Dudorov</title>
+<script>
+// срок хранения: 30 дней от текущей даты (не менее одного дня по заданию)
+var expires = new Date();
+expires.setDate(expires.getDate() + 30);
+document.cookie = "student=Dudorov; expires=" + expires.toUTCString() + "; path=/";
+</script>
+</head>
+<body>
+<h1>Cookie student</h1>
+<p>Установлено cookie: student=Dudorov, срок хранения - 30 дней.</p>
+<p id="info"></p>
+<script>
+document.getElementById("info").textContent = "document.cookie = " + document.cookie;
+</script>
+</body>
+</html>
